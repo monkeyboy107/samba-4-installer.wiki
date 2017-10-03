@@ -8,4 +8,3 @@ This project is made around installing samba 4 quickly and easily for linux serv
     Fedora
     Ubuntu
     Debian
-    Arch
